@@ -1,6 +1,6 @@
 # Fast Snail
 
-a racing shop for snails It works on phones and computers.
+A racing shop for snails. It works on phones and computers.
 
 Redesigned by [Anjon](https://github.com/Anjon771).
 
